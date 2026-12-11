@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Runtime & Personal Session Data (NEVER commit)
+app/chrome-profile/
+app/config.json
+app/dry-run-seats.png
+*.log
+
+# OS & Shortcut Artifacts
+*.lnk
+.DS_Store
+Thumbs.db
+desktop.ini
